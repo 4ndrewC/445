@@ -1,0 +1,556 @@
+{
+ "chosen": {
+  "ckpt": "work/runs/search/fin_6edb2cd27c.pt",
+  "cfg": {
+   "arch": "ds16-32-64-64",
+   "mix": [
+    0.25,
+    0.75,
+    0.0
+   ],
+   "balance": 1.0,
+   "kd": 0.8,
+   "kd_t": 1.0,
+   "lr": 0.005,
+   "wd": 0.0001,
+   "epochs": 200,
+   "batch": 64,
+   "mixup": 0.0,
+   "smooth": 0.1,
+   "max_f": 8,
+   "max_t": 0,
+   "filter_db": 8.0,
+   "mixstyle": 0.4,
+   "ema": 0.995,
+   "seed": 11,
+   "agg": "win",
+   "song_epochs": 0
+  },
+  "bits": {
+   "w_bits": 8
+  },
+  "float_val": 0.6688195139151385,
+  "ptq_val": 0.669447044279511,
+  "qat_val": 0.684279722149097,
+  "bytes_val": 0.684279722149097,
+  "val": {
+   "gtzan_val": {
+    "acc": 0.7715736040609137,
+    "bal": 0.7858026010647494
+   },
+   "full_val": {
+    "acc": 0.6430976430976431,
+    "bal": 0.5969858402372804
+   }
+  },
+  "bytes": 10331,
+  "layout": "w8",
+  "test": {
+   "gtzan_test": {
+    "acc": 0.7551724137931034,
+    "bal": 0.7626743746613045
+   },
+   "full_test": {
+    "acc": 0.5233463035019456,
+    "bal": 0.5788529426668431
+   }
+  }
+ },
+ "all": [
+  {
+   "ckpt": "work/runs/search/fin_86aabdf18f.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 10,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 4,
+    "dw_bits": 8,
+    "first_bits": 8,
+    "head_bits": 4
+   },
+   "float_val": 0.6583684359023554,
+   "ptq_val": 0.5742035283427867,
+   "qat_val": 0.656589596397301,
+   "bytes_val": 0.6568613355277357,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7563451776649747,
+     "bal": 0.7778192906837409
+    },
+    "full_val": {
+     "acc": 0.6195286195286195,
+     "bal": 0.5573774933904967
+    }
+   },
+   "bytes": 6363,
+   "layout": "w4_dw8_f8_h4"
+  },
+  {
+   "ckpt": "work/runs/search/fin_86aabdf18f.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 10,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 8
+   },
+   "float_val": 0.6583684359023554,
+   "ptq_val": 0.6580784438596465,
+   "qat_val": 0.6645335089513481,
+   "bytes_val": 0.6640910310752419,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.766497461928934,
+     "bal": 0.7843262002277348
+    },
+    "full_val": {
+     "acc": 0.6363636363636364,
+     "bal": 0.56168460022155
+    }
+   },
+   "bytes": 10331,
+   "layout": "w8"
+  },
+  {
+   "ckpt": "work/runs/search/fin_6edb2cd27c.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 11,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 4,
+    "dw_bits": 8,
+    "first_bits": 8,
+    "head_bits": 4
+   },
+   "float_val": 0.6688195139151385,
+   "ptq_val": 0.5833308368402752,
+   "qat_val": 0.6610766767714008,
+   "bytes_val": 0.6610766767714008,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.766497461928934,
+     "bal": 0.7779291339521518
+    },
+    "full_val": {
+     "acc": 0.6262626262626263,
+     "bal": 0.5556558916138676
+    }
+   },
+   "bytes": 6363,
+   "layout": "w4_dw8_f8_h4"
+  },
+  {
+   "ckpt": "work/runs/search/fin_6edb2cd27c.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 11,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 8
+   },
+   "float_val": 0.6688195139151385,
+   "ptq_val": 0.669447044279511,
+   "qat_val": 0.684279722149097,
+   "bytes_val": 0.684279722149097,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7715736040609137,
+     "bal": 0.7858026010647494
+    },
+    "full_val": {
+     "acc": 0.6430976430976431,
+     "bal": 0.5969858402372804
+    }
+   },
+   "bytes": 10331,
+   "layout": "w8",
+   "test": {
+    "gtzan_test": {
+     "acc": 0.7551724137931034,
+     "bal": 0.7626743746613045
+    },
+    "full_test": {
+     "acc": 0.5233463035019456,
+     "bal": 0.5788529426668431
+    }
+   }
+  },
+  {
+   "ckpt": "work/runs/search/fin_0746acdd6b.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 12,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 4,
+    "dw_bits": 8,
+    "first_bits": 8,
+    "head_bits": 4
+   },
+   "float_val": 0.6676221210274902,
+   "ptq_val": 0.6164763747438304,
+   "qat_val": 0.6740555947507101,
+   "bytes_val": 0.67468059475071,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7766497461928934,
+     "bal": 0.7847158631365793
+    },
+    "full_val": {
+     "acc": 0.6206509539842873,
+     "bal": 0.5727114433085266
+    }
+   },
+   "bytes": 6363,
+   "layout": "w4_dw8_f8_h4"
+  },
+  {
+   "ckpt": "work/runs/search/fin_0746acdd6b.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 12,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 8
+   },
+   "float_val": 0.6676221210274902,
+   "ptq_val": 0.6667141816227802,
+   "qat_val": 0.6764432542598595,
+   "bytes_val": 0.6792444832205862,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7766497461928934,
+     "bal": 0.7908026010647495
+    },
+    "full_val": {
+     "acc": 0.6386083052749719,
+     "bal": 0.581839220248279
+    }
+   },
+   "bytes": 10331,
+   "layout": "w8"
+  },
+  {
+   "ckpt": "work/runs/search/fin_8e9165a2d9.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 13,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 4,
+    "dw_bits": 8,
+    "first_bits": 8,
+    "head_bits": 4
+   },
+   "float_val": 0.6639428450281866,
+   "ptq_val": 0.5002108391072537,
+   "qat_val": 0.656467616619359,
+   "bytes_val": 0.656467616619359,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7614213197969543,
+     "bal": 0.7689777273025353
+    },
+    "full_val": {
+     "acc": 0.6240179573512907,
+     "bal": 0.5515139134417637
+    }
+   },
+   "bytes": 6363,
+   "layout": "w4_dw8_f8_h4"
+  },
+  {
+   "ckpt": "work/runs/search/fin_8e9165a2d9.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 13,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 8
+   },
+   "float_val": 0.6639428450281866,
+   "ptq_val": 0.6594958307075487,
+   "qat_val": 0.6739859822838992,
+   "bytes_val": 0.6739859822838992,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.766497461928934,
+     "bal": 0.7747658117670906
+    },
+    "full_val": {
+     "acc": 0.6341189674523008,
+     "bal": 0.5814745026388645
+    }
+   },
+   "bytes": 10331,
+   "layout": "w8"
+  },
+  {
+   "ckpt": "work/runs/search/fin_773f13c8ce.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 14,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 4,
+    "dw_bits": 8,
+    "first_bits": 8,
+    "head_bits": 4
+   },
+   "float_val": 0.6741706347226291,
+   "ptq_val": 0.578146640062952,
+   "qat_val": 0.6763656168233214,
+   "bytes_val": 0.6766373559537562,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7868020304568528,
+     "bal": 0.7965960062954948
+    },
+    "full_val": {
+     "acc": 0.6184062850729517,
+     "bal": 0.5664726814506597
+    }
+   },
+   "bytes": 6363,
+   "layout": "w4_dw8_f8_h4"
+  },
+  {
+   "ckpt": "work/runs/search/fin_773f13c8ce.pt",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 14,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "bits": {
+    "w_bits": 8
+   },
+   "float_val": 0.6741706347226291,
+   "ptq_val": 0.6708152640849282,
+   "qat_val": 0.6800969381667266,
+   "bytes_val": 0.6806318351918983,
+   "val": {
+    "gtzan_val": {
+     "acc": 0.7868020304568528,
+     "bal": 0.7985871204669157
+    },
+    "full_val": {
+     "acc": 0.6296296296296297,
+     "bal": 0.5744616399269437
+    }
+   },
+   "bytes": 10331,
+   "layout": "w8"
+  }
+ ]
+}

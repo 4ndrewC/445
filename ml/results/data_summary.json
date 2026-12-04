@@ -1,0 +1,54 @@
+{
+ "name": "FMA full (fma_full, untrimmed tracks), mapped to the 10 GTZAN genres",
+ "songs": 9107,
+ "bytes_features": 11670290048,
+ "hours": 588.1,
+ "train": {
+  "songs": 7188,
+  "artists": 1902,
+  "per_genre": {
+   "blues": 358,
+   "classical": 742,
+   "country": 336,
+   "disco": 138,
+   "hiphop": 1163,
+   "jazz": 960,
+   "metal": 654,
+   "pop": 1199,
+   "reggae": 458,
+   "rock": 1180
+  }
+ },
+ "val": {
+  "songs": 891,
+  "artists": 244,
+  "per_genre": {
+   "blues": 44,
+   "classical": 118,
+   "country": 13,
+   "disco": 23,
+   "hiphop": 190,
+   "jazz": 90,
+   "metal": 36,
+   "pop": 113,
+   "reggae": 80,
+   "rock": 184
+  }
+ },
+ "test": {
+  "songs": 1028,
+  "artists": 243,
+  "per_genre": {
+   "blues": 42,
+   "classical": 112,
+   "country": 79,
+   "disco": 11,
+   "hiphop": 142,
+   "jazz": 165,
+   "metal": 116,
+   "pop": 182,
+   "reggae": 45,
+   "rock": 134
+  }
+ }
+}

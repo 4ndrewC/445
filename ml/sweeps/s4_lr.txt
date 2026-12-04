@@ -1,0 +1,8 @@
+base  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75
+lr3e-3  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 3e-3
+lr3e-4  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 3e-4
+wd1e-2  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --weight-decay 1e-2
+lr3e-3_wd1e-2  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 3e-3 --weight-decay 1e-2
+drop0.1  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --dropout 0.1
+ls0  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --label-smoothing 0
+ep120  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --epochs 120

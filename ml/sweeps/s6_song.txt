@@ -1,0 +1,6 @@
+# Stage 6: song-level models. Per-window CNN (unchanged) + learned aggregator over the clip's windows in time
+# order; song loss + 0.5 x per-window loss. Windows: 8 random 3 s crops per clip, sorted in time.
+attn_ft      --agg attn  --init work/runs/s4_lr/lr3e-3_s{seed}/best.pt --epochs 20 --lr 1e-3
+gru_ft       --agg gru   --init work/runs/s4_lr/lr3e-3_s{seed}/best.pt --epochs 20 --lr 1e-3
+tconv_ft     --agg tconv --init work/runs/s4_lr/lr3e-3_s{seed}/best.pt --epochs 20 --lr 1e-3
+gru_scratch  --agg gru   --epochs 60 --lr 3e-3

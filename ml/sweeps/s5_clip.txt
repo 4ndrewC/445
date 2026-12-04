@@ -1,0 +1,5 @@
+# Stage 5: train on whole 30 s clips (8 random 3 s windows per clip, loss on the clip) instead of single windows.
+# Same recipe as the current best (s4_lr/lr3e-3: 75 % FMA, mixup 0.4, lr 3e-3, 60 epochs, EMA).
+clipfeat     --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 3e-3 --clip-train feat --clip-windows 8
+clipprob     --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 3e-3 --clip-train prob --clip-windows 8
+clipfeat_ft  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --lr 1e-3 --clip-train feat --clip-windows 8 --epochs 20 --init work/runs/s4_lr/lr3e-3_s{seed}/best.pt

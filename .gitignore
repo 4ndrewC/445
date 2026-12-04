@@ -1,0 +1,33 @@
+# Personal settings and secrets
+ml/cluster.env
+ml/cluster/site.env
+ml/cluster/jobs.log
+
+# Data, caches, training runs (large; downloaded or made on the cluster)
+ml/work/
+ml/checkpoints/
+ml/results/preds/
+ml/cluster/logs/
+data/
+*.wav
+*.mp3
+stm32-fft/songs/
+stm32-fft/audios/
+stm32-fft/genre_clip.c
+
+# Python
+.venv/
+ml/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build outputs
+build/
+build-*/
+*.elf
+*.bin
+!ml/results/deploy/*/model.bin
+*.map
+*.o
+*.d

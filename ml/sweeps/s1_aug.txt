@@ -1,0 +1,7 @@
+# Stage 1: augmentation, GTZAN only. Tiny ESP32 model ds16-32-64-64, 60 epochs, EMA, no early stopping.
+ref_fixed        --crop fixed
+crop             --crop random
+crop_mix         --crop random --mixup 0.4
+crop_spec2       --crop random --fmasks 2 --tmasks 2
+crop_fshift      --crop random --freq-shift 4
+crop_all         --crop random --mixup 0.4 --fmasks 2 --tmasks 2 --freq-shift 4

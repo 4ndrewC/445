@@ -1,0 +1,4 @@
+kd50_T2  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --teacher ml/work/runs/t_teacher/t393_fma50_s0/best.pt --kd-weight 0.5 --kd-temp 2
+kd80_T2  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --teacher ml/work/runs/t_teacher/t393_fma50_s0/best.pt --kd-weight 0.8 --kd-temp 2
+kd50_T4  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --teacher ml/work/runs/t_teacher/t393_fma50_s0/best.pt --kd-weight 0.5 --kd-temp 4
+kd80_T4  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75 --teacher ml/work/runs/t_teacher/t393_fma50_s0/best.pt --kd-weight 0.8 --kd-temp 4

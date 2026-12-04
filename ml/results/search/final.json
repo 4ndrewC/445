@@ -1,0 +1,607 @@
+{
+ "winner": {
+  "arch": "ds16-32-64-64",
+  "mix": [
+   0.25,
+   0.75,
+   0.0
+  ],
+  "balance": 1.0,
+  "kd": 0.8,
+  "kd_t": 1.0,
+  "lr": 0.005,
+  "wd": 0.0001,
+  "epochs": 200,
+  "batch": 64,
+  "mixup": 0.0,
+  "smooth": 0.1,
+  "max_f": 8,
+  "max_t": 0,
+  "filter_db": 8.0,
+  "mixstyle": 0.4,
+  "ema": 0.995,
+  "seed": 0,
+  "agg": "pool",
+  "song_epochs": 20
+ },
+ "winner_group": "c95c02b41c",
+ "reference_group": "0762f570d6",
+ "table": [
+  {
+   "group": "c95c02b41c",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "pool",
+    "song_epochs": 20
+   },
+   "mean_val": 0.6683554057172525,
+   "keys": [
+    "cca1621c9b",
+    "35ecfc8b13",
+    "5db5fae074",
+    "55fdeb10aa",
+    "ec86af17c5"
+   ]
+  },
+  {
+   "group": "19dbaebdc6",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "attn",
+    "song_epochs": 20
+   },
+   "mean_val": 0.667367409533431,
+   "keys": [
+    "43e6bf7a9a",
+    "1ae1fa1d41",
+    "3e59f7045c",
+    "51fd5f2319",
+    "a379d6191b"
+   ]
+  },
+  {
+   "group": "ae40c69fb1",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.66658471011916,
+   "keys": [
+    "86aabdf18f",
+    "6edb2cd27c",
+    "0746acdd6b",
+    "8e9165a2d9",
+    "773f13c8ce"
+   ]
+  },
+  {
+   "group": "155abab53d",
+   "cfg": {
+    "arch": "ds16-32-64-80",
+    "mix": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 3.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 16,
+    "max_t": 0,
+    "filter_db": 4.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "pool",
+    "song_epochs": 20
+   },
+   "mean_val": 0.660961441082055,
+   "keys": [
+    "05691739a9",
+    "a457985f93",
+    "75bdac90c0",
+    "8f0f696c88",
+    "874178f891"
+   ]
+  },
+  {
+   "group": "6dfff086c5",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 128,
+    "mixup": 0.4,
+    "smooth": 0.0,
+    "max_f": 0,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "attn",
+    "song_epochs": 20
+   },
+   "mean_val": 0.6595197403852306,
+   "keys": [
+    "c2682429bd",
+    "f804f58bbf",
+    "25a09e0dd6",
+    "70e29ac6b8",
+    "90bf203433"
+   ]
+  },
+  {
+   "group": "b82381530a",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 128,
+    "mixup": 0.4,
+    "smooth": 0.0,
+    "max_f": 0,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "pool",
+    "song_epochs": 20
+   },
+   "mean_val": 0.659289241743451,
+   "keys": [
+    "4dabf31f30",
+    "5cd3deda5f",
+    "a62116a2f1",
+    "ff78476818",
+    "e6f40a4220"
+   ]
+  },
+  {
+   "group": "e88d76d2e5",
+   "cfg": {
+    "arch": "ds16-32-64-80",
+    "mix": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 3.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 16,
+    "max_t": 0,
+    "filter_db": 4.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "attn",
+    "song_epochs": 20
+   },
+   "mean_val": 0.6538311634493102,
+   "keys": [
+    "24915b856f",
+    "8697f2d762",
+    "3671f46d0a",
+    "967e483b64",
+    "c56c439a3d"
+   ]
+  },
+  {
+   "group": "1276483c56",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 128,
+    "mixup": 0.4,
+    "smooth": 0.0,
+    "max_f": 0,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 20
+   },
+   "mean_val": 0.6520857031649451,
+   "keys": [
+    "15633f3fd3",
+    "1ee2a8a960",
+    "e52210445b",
+    "ba3c962892",
+    "05d80e58d4"
+   ]
+  },
+  {
+   "group": "fcb6fa09c1",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 20
+   },
+   "mean_val": 0.651237599156093,
+   "keys": [
+    "9ff4038105",
+    "d026f389b4",
+    "ba429bf44d",
+    "1ccb6f25ce",
+    "3f94ed786a"
+   ]
+  },
+  {
+   "group": "c1b2cd28b1",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 1.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 128,
+    "mixup": 0.4,
+    "smooth": 0.0,
+    "max_f": 0,
+    "max_t": 0,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.6511593005150045,
+   "keys": [
+    "b3627a917c",
+    "4165f2e9f4",
+    "253ae98ab1",
+    "25ddf7f0af",
+    "9d30fef225"
+   ]
+  },
+  {
+   "group": "d1ea5cf144",
+   "cfg": {
+    "arch": "ds16-32-64-80",
+    "mix": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 3.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 16,
+    "max_t": 0,
+    "filter_db": 4.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.6502033707671091,
+   "keys": [
+    "386d934afa",
+    "cfdcae5e7e",
+    "339846c017",
+    "d87f630d22",
+    "c829fde4b1"
+   ]
+  },
+  {
+   "group": "972f73c72e",
+   "cfg": {
+    "arch": "ds16-32-64-80",
+    "mix": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 3.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 64,
+    "mixup": 0.0,
+    "smooth": 0.1,
+    "max_f": 16,
+    "max_t": 0,
+    "filter_db": 4.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 20
+   },
+   "mean_val": 0.648573804212325,
+   "keys": [
+    "99a133ec3e",
+    "c1f624e51d",
+    "70a7b85ccf",
+    "6ea801c6cc",
+    "1b439dc83e"
+   ]
+  },
+  {
+   "group": "53da118cd7",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 3.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 100,
+    "batch": 128,
+    "mixup": 0.0,
+    "smooth": 0.0,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 0.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.6483547524637736,
+   "keys": [
+    "8be90995cf",
+    "66a925aab2",
+    "f58e7e70be",
+    "718429c12e",
+    "72b1625c89"
+   ]
+  },
+  {
+   "group": "b1366fb604",
+   "cfg": {
+    "arch": "bc1",
+    "mix": [
+     0.15,
+     0.15,
+     0.7
+    ],
+    "balance": 1.0,
+    "kd": 0.5,
+    "kd_t": 2.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 200,
+    "batch": 128,
+    "mixup": 0.2,
+    "smooth": 0.0,
+    "max_f": 8,
+    "max_t": 0,
+    "filter_db": 4.0,
+    "mixstyle": 0.0,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.6305164816347598,
+   "keys": [
+    "e2887c4427",
+    "a3d9a7734a",
+    "645fa191a5",
+    "3a7725bade",
+    "4d8bede5d9"
+   ]
+  },
+  {
+   "group": "d2bda67755",
+   "cfg": {
+    "arch": "bc1.25",
+    "mix": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "balance": 1.0,
+    "kd": 0.8,
+    "kd_t": 2.0,
+    "lr": 0.005,
+    "wd": 0.0001,
+    "epochs": 100,
+    "batch": 64,
+    "mixup": 0.4,
+    "smooth": 0.1,
+    "max_f": 0,
+    "max_t": 20,
+    "filter_db": 8.0,
+    "mixstyle": 0.4,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.6204427334494688,
+   "keys": [
+    "d8f7f23845",
+    "c23b236c7d",
+    "bbec96b9e9",
+    "921258884e",
+    "52fc85a8a2"
+   ]
+  },
+  {
+   "group": "0762f570d6",
+   "cfg": {
+    "arch": "ds16-32-64-64",
+    "mix": [
+     0.25,
+     0.75,
+     0.0
+    ],
+    "balance": 0.0,
+    "kd": 0.0,
+    "kd_t": 2.0,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "epochs": 60,
+    "batch": 64,
+    "mixup": 0.4,
+    "smooth": 0.1,
+    "max_f": 16,
+    "max_t": 20,
+    "filter_db": 0.0,
+    "mixstyle": 0.0,
+    "ema": 0.995,
+    "seed": 0,
+    "agg": "win",
+    "song_epochs": 0
+   },
+   "mean_val": 0.5825002061747936,
+   "keys": [
+    "b38b709675",
+    "c962c710ab",
+    "2907dfe96e",
+    "c7bc37ec5e",
+    "8a4ce5ad47"
+   ]
+  }
+ ]
+}

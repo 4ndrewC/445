@@ -1,0 +1,8 @@
+# Cluster venv (ml/tools/cluster.sh setup). torch from PyPI ships CUDA 12 wheels (fine for A40).
+torch>=2.5
+numpy>=1.26
+scipy>=1.13
+librosa>=0.10
+soundfile>=0.12
+pytest>=8
+transformers>=5.0     # teacher.py: MERT (as HubertModel) and AST

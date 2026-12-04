@@ -1,0 +1,4 @@
+g_long  --crop random --mixup 0.4 --epoch-size 13260
+fma25_long  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.25
+fma50_long  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.5
+fma75_long  --crop random --mixup 0.4 --epoch-size 13260 --fma-frac 0.75

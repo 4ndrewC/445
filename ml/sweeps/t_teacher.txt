@@ -1,0 +1,1 @@
+t393_fma50  --channels 32 64 128 256 --in-pool 2 --crop random --mixup 0.4 --epoch-size 13260 --epochs 40 --patience 1000 --ema 0.995 --fma-frac 0.5

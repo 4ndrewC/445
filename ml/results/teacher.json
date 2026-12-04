@@ -1,0 +1,165 @@
+{
+ "best": "mert_L5+L8+L11+ast/mlp",
+ "probes": {
+  "mert_mean/linear": {
+   "gtzan_val_acc": 0.7208121827411168,
+   "gtzan_val_bal": 0.726379981200953,
+   "gtzan_test_acc": 0.7620689655172413,
+   "gtzan_test_bal": 0.7647787189945144,
+   "full_val_acc": 0.6419753086419753,
+   "full_val_bal": 0.5780970837601725,
+   "full_test_acc": 0.5603112840466926,
+   "full_test_bal": 0.5774129826907174,
+   "val_score": 0.6494546332506447
+  },
+  "mert_mean/mlp": {
+   "gtzan_val_acc": 0.7258883248730964,
+   "gtzan_val_bal": 0.7259430673049598,
+   "gtzan_test_acc": 0.8310344827586207,
+   "gtzan_test_bal": 0.8348151020126828,
+   "full_val_acc": 0.6554433221099888,
+   "full_val_bal": 0.5626731259764216,
+   "full_test_acc": 0.5972762645914397,
+   "full_test_bal": 0.61540586301182,
+   "val_score": 0.644280725424759
+  },
+  "mert_L5/linear": {
+   "gtzan_val_acc": 0.7360406091370558,
+   "gtzan_val_bal": 0.737328985308525,
+   "gtzan_test_acc": 0.7862068965517242,
+   "gtzan_test_bal": 0.7909686550266362,
+   "full_val_acc": 0.6139169472502806,
+   "full_val_bal": 0.5462501451726473,
+   "full_test_acc": 0.5680933852140078,
+   "full_test_bal": 0.6085959505106162,
+   "val_score": 0.6411453771548515
+  },
+  "mert_L5/mlp": {
+   "gtzan_val_acc": 0.7563451776649747,
+   "gtzan_val_bal": 0.750038909655278,
+   "gtzan_test_acc": 0.8137931034482758,
+   "gtzan_test_bal": 0.8169027948115822,
+   "full_val_acc": 0.6419753086419753,
+   "full_val_bal": 0.5543629158975073,
+   "full_test_acc": 0.5924124513618677,
+   "full_test_bal": 0.610126742339535,
+   "val_score": 0.655354046781241
+  },
+  "mert_L8/linear": {
+   "gtzan_val_acc": 0.7309644670050761,
+   "gtzan_val_bal": 0.7270547199319578,
+   "gtzan_test_acc": 0.7724137931034483,
+   "gtzan_test_bal": 0.7769879717571597,
+   "full_val_acc": 0.6127946127946128,
+   "full_val_bal": 0.5559676734986094,
+   "full_test_acc": 0.5651750972762646,
+   "full_test_bal": 0.5983348077404875,
+   "val_score": 0.6434660702518428
+  },
+  "mert_L8/mlp": {
+   "gtzan_val_acc": 0.766497461928934,
+   "gtzan_val_bal": 0.7652258965813954,
+   "gtzan_test_acc": 0.8172413793103448,
+   "gtzan_test_bal": 0.8205056920636732,
+   "full_val_acc": 0.6442199775533108,
+   "full_val_bal": 0.5546794964326904,
+   "full_test_acc": 0.5953307392996109,
+   "full_test_bal": 0.6154675042132176,
+   "val_score": 0.6605884791808122
+  },
+  "mert_L11/linear": {
+   "gtzan_val_acc": 0.6649746192893401,
+   "gtzan_val_bal": 0.6717873799970987,
+   "gtzan_test_acc": 0.7517241379310344,
+   "gtzan_test_bal": 0.7547727571629129,
+   "full_val_acc": 0.6071829405162739,
+   "full_val_bal": 0.545007595478363,
+   "full_test_acc": 0.5272373540856031,
+   "full_test_bal": 0.5320659228474927,
+   "val_score": 0.6049911073838515
+  },
+  "mert_L11/mlp": {
+   "gtzan_val_acc": 0.7055837563451777,
+   "gtzan_val_bal": 0.7073070911753776,
+   "gtzan_test_acc": 0.7862068965517242,
+   "gtzan_test_bal": 0.7921167512811006,
+   "full_val_acc": 0.6352413019079686,
+   "full_val_bal": 0.5460598775051166,
+   "full_test_acc": 0.5758754863813229,
+   "full_test_bal": 0.5866542880194352,
+   "val_score": 0.6258218169251472
+  },
+  "ast/linear": {
+   "gtzan_val_acc": 0.7411167512690355,
+   "gtzan_val_bal": 0.7398833256825584,
+   "gtzan_test_acc": 0.7689655172413793,
+   "gtzan_test_bal": 0.7713205239122927,
+   "full_val_acc": 0.6430976430976431,
+   "full_val_bal": 0.5660278094328202,
+   "full_test_acc": 0.5885214007782101,
+   "full_test_bal": 0.6042523683509062,
+   "val_score": 0.6535722803509278
+  },
+  "ast/mlp": {
+   "gtzan_val_acc": 0.7461928934010152,
+   "gtzan_val_bal": 0.7462202240782803,
+   "gtzan_test_acc": 0.7827586206896552,
+   "gtzan_test_bal": 0.7856445750105372,
+   "full_val_acc": 0.6599326599326599,
+   "full_val_bal": 0.5817400941110418,
+   "full_test_acc": 0.6235408560311284,
+   "full_test_bal": 0.6194232684121321,
+   "val_score": 0.6639664937560286
+  },
+  "mert_mean+ast/linear": {
+   "gtzan_val_acc": 0.7360406091370558,
+   "gtzan_val_bal": 0.7441970660768614,
+   "gtzan_test_acc": 0.8103448275862069,
+   "gtzan_test_bal": 0.812981377297979,
+   "full_val_acc": 0.6386083052749719,
+   "full_val_bal": 0.5673736663303922,
+   "full_test_acc": 0.5992217898832685,
+   "full_test_bal": 0.6248929869426558,
+   "val_score": 0.651707137733724
+  },
+  "mert_mean+ast/mlp": {
+   "gtzan_val_acc": 0.7614213197969543,
+   "gtzan_val_bal": 0.7676683518243621,
+   "gtzan_test_acc": 0.8379310344827586,
+   "gtzan_test_bal": 0.8416551787519531,
+   "full_val_acc": 0.6666666666666666,
+   "full_val_bal": 0.5825299017043089,
+   "full_test_acc": 0.6245136186770428,
+   "full_test_bal": 0.6248565367769154,
+   "val_score": 0.6719756107506316
+  },
+  "mert_L5+L8+L11+ast/linear": {
+   "gtzan_val_acc": 0.751269035532995,
+   "gtzan_val_bal": 0.7501748351108966,
+   "gtzan_test_acc": 0.8137931034482758,
+   "gtzan_test_bal": 0.816716736148744,
+   "full_val_acc": 0.6296296296296297,
+   "full_val_bal": 0.558671019078558,
+   "full_test_acc": 0.5894941634241245,
+   "full_test_bal": 0.5893150431344907,
+   "val_score": 0.6549700273057765
+  },
+  "mert_L5+L8+L11+ast/mlp": {
+   "gtzan_val_acc": 0.7868020304568528,
+   "gtzan_val_bal": 0.7894074822591446,
+   "gtzan_test_acc": 0.8482758620689655,
+   "gtzan_test_bal": 0.8511443567401576,
+   "full_val_acc": 0.6666666666666666,
+   "full_val_bal": 0.591495949473688,
+   "full_test_acc": 0.6381322957198443,
+   "full_test_bal": 0.6453500721245651,
+   "val_score": 0.6891489899652704
+  }
+ },
+ "songs": 13680,
+ "oof_train_acc": {
+  "gtzan": 0.8665158371040724,
+  "fma30": 0.639681668496158,
+  "full": 0.6521981079577073
+ }
+}
